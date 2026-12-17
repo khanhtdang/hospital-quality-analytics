@@ -1,0 +1,41 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+profiles.yml
+*.pem
+*.p8
+*.key
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local datasets
+data/raw/*
+data/processed/*
+
+# Logs
+logs/
+*.log
+
+# dbt generated files
+target/
+dbt_packages/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Power BI local files
+*.pbix
+*.pbit
+
+# Editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
